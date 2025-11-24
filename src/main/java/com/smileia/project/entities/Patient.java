@@ -36,7 +36,7 @@ public class Patient implements Serializable {
 	    private String tipoConsulta;
 	    
 	    @Column(name = "preferencia_horario")
-	    private String preferenciaHorario; // O texto livre sobre dia/período
+	    private String preferenciaHorario; 
 
 	    // --- HISTÓRICO DE SAÚDE ---
 	    private String gestante; 
